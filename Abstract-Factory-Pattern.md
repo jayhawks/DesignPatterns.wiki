@@ -1,3 +1,5 @@
 # Purpose
 
+# Class Diagram
+
 # Steps
