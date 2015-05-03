@@ -1,5 +1,7 @@
 ## Purpose
 
+The Abstract Factory Pattern is a factory that produces factories.  The pattern encapsulates groups of individual factories and provides access via an interface without exposing or specifying their concrete classes.
+
 ## Class Diagram
 
 ## Steps
