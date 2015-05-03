@@ -7,7 +7,7 @@ The Abstract Factory Pattern is a factory that produces factories.  The pattern 
 ## Steps
 
 Assumptions:
-* There are two types of factories, TwoWheel vehicles and FourWheel vehicles.
+* We use two types of factories for our example, TwoWheel vehicles and FourWheel vehicles.
 
 1. Create an interface for two wheel vehicles
 2. Create an interface for four wheel vehicles
